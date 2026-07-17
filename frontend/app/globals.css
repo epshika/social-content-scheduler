@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #0f1420;
+  color: #edeff5;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+::selection {
+  background: #f5a623;
+  color: #0f1420;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #4b5468 transparent;
+}
+
+.status-dot {
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, 0.15);
+}
